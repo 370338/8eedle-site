@@ -52,7 +52,8 @@ export default function App() {
   const [activeItem, setActiveItem] = useState("");
 
   function WobbleCursor() {
-    const frames = [")", "|", "(", "|"];
+    //const frames = [")", "|", "(", "|"];
+    const frames = ["∞", "ºo", "8", "oº", "∞", "ºo", "8", "oº"];
 
     {
       /*
